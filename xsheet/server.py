@@ -13,8 +13,12 @@
   POST /api/build              recompute all dialogue cues (+ optional layout=1, blinks=1) -> project.json
   GET  /api/validate           check project.json files, references, timing -> {ok, errors, warnings}
   POST /api/render?fps=30      mix + render in the background;  GET /api/render -> progress"""
-import json, os, re, shutil, threading, time, webbrowser
+import json, mimetypes, os, re, shutil, threading, time, webbrowser
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+
+# Windows can map .js to text/plain in the registry, which makes browsers refuse ES modules.
+mimetypes.add_type("text/javascript", ".js")
+mimetypes.add_type("text/css", ".css")
 from urllib.parse import urlparse, parse_qs, unquote
 
 from . import project as prj

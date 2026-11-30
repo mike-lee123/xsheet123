@@ -1,0 +1,1494 @@
+{
+ "format": "xsheet-studio/1",
+ "title": "猴硐貓村・罐罐通行稅篇 / The Can Toll",
+ "fps": 12,
+ "size": [
+  1920,
+  1080
+ ],
+ "duration": 40.36,
+ "background": "assets/bg/bridge.png",
+ "light": {
+  "rgb": [
+   255,
+   246,
+   232
+  ],
+  "amount": 0.12
+ },
+ "look": {
+  "preset": "sunny",
+  "golden_gain": [
+   1.06,
+   1.05,
+   1.02
+  ],
+  "dusk_gain": [
+   1.03,
+   1.02,
+   1.0
+  ],
+  "sun_rgb": [
+   255,
+   246,
+   215
+  ],
+  "dapple_amount": 0.55,
+  "dapple_box": [
+   0,
+   100,
+   1050,
+   1000
+  ],
+  "lamp_rgb": [
+   255,
+   200,
+   140
+  ],
+  "lamp_min": 0,
+  "lamp_max": 0.03,
+  "lamps": [
+   [
+    1520,
+    280,
+    160,
+    0.8
+   ],
+   [
+    1760,
+    280,
+    160,
+    0.8
+   ],
+   [
+    1560,
+    560,
+    420,
+    0.5
+   ]
+  ],
+  "saturation": 1.08,
+  "haze": 0,
+  "haze_rgb": [
+   175,
+   182,
+   195
+  ],
+  "vignette": 0,
+  "water_ripple": null,
+  "cctv": null
+ },
+ "weather": {
+  "rain": 0,
+  "rain_wind": 0.2,
+  "rain_speed": 1.0,
+  "splash": 0.6,
+  "rain_rgb": [
+   210,
+   220,
+   235
+  ],
+  "rain_db": -30
+ },
+ "subtitles": {
+  "show": true,
+  "size": 54,
+  "size2": 36,
+  "margin": 60,
+  "font": null
+ },
+ "props": [],
+ "occluders": [
+  {
+   "id": "counter",
+   "name": "攤位前板",
+   "name_en": "Stall front",
+   "poly": [
+    [
+     1203,
+     520
+    ],
+    [
+     1920,
+     520
+    ],
+    [
+     1920,
+     918
+    ],
+    [
+     1203,
+     918
+    ]
+   ],
+   "z": 20
+  }
+ ],
+ "clips": [
+  {
+   "char": "ama",
+   "action": "work",
+   "t0": 0,
+   "t1": 2.9
+  },
+  {
+   "char": "boss",
+   "face": "smug",
+   "t0": 36.958,
+   "t1": 40.36
+  },
+  {
+   "char": "tourist",
+   "action": "walk",
+   "t0": 0.4,
+   "t1": 2.5,
+   "move": {
+    "from": [
+     -1000,
+     0
+    ]
+   }
+  },
+  {
+   "char": "tourist",
+   "action": "stop",
+   "t0": 2.5,
+   "t1": 2.75
+  },
+  {
+   "char": "stray",
+   "action": "walk",
+   "t0": 14.13,
+   "t1": 23.130000000000003,
+   "move": {
+    "from": [
+     -2520,
+     0
+    ],
+    "to": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "char": "tourist",
+   "face": "shocked",
+   "t0": 10.96,
+   "t1": 14.66
+  },
+  {
+   "char": "boss",
+   "face": "demand",
+   "t0": 6.111,
+   "t1": 11.11
+  },
+  {
+   "char": "boss",
+   "face": "demand",
+   "t0": 14.211,
+   "t1": 18.41
+  }
+ ],
+ "dialogue": [
+  {
+   "id": "01",
+   "char": "tourist",
+   "text": "哇——這就是傳說中的貓村！",
+   "t": 2.8,
+   "audio": "audio/scripts/s1/01_tourist.mp3",
+   "tts": {
+    "provider": "fal-ai/minimax/speech-2.8-hd",
+    "voice_id": "male-qn-daxuesheng",
+    "speed": 1.05,
+    "emotion": "happy"
+   },
+   "dur": 2.9605,
+   "cues": [
+    [
+     0.0,
+     "closed"
+    ],
+    [
+     0.3333,
+     "open"
+    ],
+    [
+     0.4167,
+     "half"
+    ],
+    [
+     0.5833,
+     "closed"
+    ],
+    [
+     1.25,
+     "half"
+    ],
+    [
+     1.3333,
+     "open"
+    ],
+    [
+     1.4167,
+     "half"
+    ],
+    [
+     1.5,
+     "open"
+    ],
+    [
+     1.6667,
+     "half"
+    ],
+    [
+     1.75,
+     "open"
+    ],
+    [
+     1.9167,
+     "half"
+    ],
+    [
+     2.0,
+     "open"
+    ],
+    [
+     2.1667,
+     "half"
+    ],
+    [
+     2.25,
+     "open"
+    ],
+    [
+     2.3333,
+     "half"
+    ],
+    [
+     2.4167,
+     "open"
+    ],
+    [
+     2.5833,
+     "closed"
+    ]
+   ]
+  },
+  {
+   "id": "02",
+   "char": "boss",
+   "text": "站住。本礦長在此，要過橋，先繳罐罐稅。",
+   "t": 6.111,
+   "audio": "audio/scripts/s1/02_boss.mp3",
+   "tts": {
+    "provider": "fal-ai/minimax/speech-2.8-hd",
+    "voice_id": "male-qn-badao",
+    "speed": 0.95,
+    "emotion": "neutral"
+   },
+   "dur": 4.5,
+   "cues": [
+    [
+     0.0,
+     "closed"
+    ],
+    [
+     0.3333,
+     "half"
+    ],
+    [
+     0.4167,
+     "open"
+    ],
+    [
+     0.5833,
+     "half"
+    ],
+    [
+     0.75,
+     "closed"
+    ],
+    [
+     1.1667,
+     "open"
+    ],
+    [
+     1.4167,
+     "half"
+    ],
+    [
+     1.5,
+     "open"
+    ],
+    [
+     1.6667,
+     "half"
+    ],
+    [
+     1.75,
+     "open"
+    ],
+    [
+     1.8333,
+     "half"
+    ],
+    [
+     2.0833,
+     "closed"
+    ],
+    [
+     2.3333,
+     "open"
+    ],
+    [
+     2.4167,
+     "half"
+    ],
+    [
+     2.5,
+     "open"
+    ],
+    [
+     2.5833,
+     "half"
+    ],
+    [
+     2.9167,
+     "closed"
+    ],
+    [
+     3.1667,
+     "open"
+    ],
+    [
+     3.4167,
+     "half"
+    ],
+    [
+     3.5833,
+     "open"
+    ],
+    [
+     3.6667,
+     "half"
+    ],
+    [
+     3.75,
+     "open"
+    ],
+    [
+     3.8333,
+     "half"
+    ],
+    [
+     3.9167,
+     "open"
+    ],
+    [
+     4.0,
+     "half"
+    ],
+    [
+     4.0833,
+     "closed"
+    ]
+   ]
+  },
+  {
+   "id": "03",
+   "char": "tourist",
+   "text": "蛤？過個橋也要收過路費？",
+   "t": 10.96,
+   "audio": "audio/scripts/s1/03_tourist.mp3",
+   "tts": {
+    "provider": "fal-ai/minimax/speech-2.8-hd",
+    "voice_id": "male-qn-daxuesheng",
+    "speed": 1.05,
+    "emotion": "surprised"
+   },
+   "dur": 2.9007,
+   "cues": [
+    [
+     0.0,
+     "closed"
+    ],
+    [
+     0.3333,
+     "open"
+    ],
+    [
+     0.4167,
+     "half"
+    ],
+    [
+     0.5833,
+     "closed"
+    ],
+    [
+     1.0833,
+     "open"
+    ],
+    [
+     1.1667,
+     "half"
+    ],
+    [
+     1.25,
+     "open"
+    ],
+    [
+     1.3333,
+     "half"
+    ],
+    [
+     1.4167,
+     "open"
+    ],
+    [
+     1.6667,
+     "half"
+    ],
+    [
+     1.75,
+     "open"
+    ],
+    [
+     1.8333,
+     "half"
+    ],
+    [
+     1.9167,
+     "open"
+    ],
+    [
+     2.1667,
+     "half"
+    ],
+    [
+     2.3333,
+     "open"
+    ],
+    [
+     2.4167,
+     "half"
+    ],
+    [
+     2.5,
+     "closed"
+    ]
+   ]
+  },
+  {
+   "id": "04",
+   "char": "boss",
+   "text": "一人一罐，拍照另計，摸頭三罐起跳。",
+   "t": 14.211,
+   "audio": "audio/scripts/s1/04_boss.mp3",
+   "tts": {
+    "provider": "fal-ai/minimax/speech-2.8-hd",
+    "voice_id": "male-qn-badao",
+    "speed": 0.95,
+    "emotion": "neutral"
+   },
+   "dur": 3.7,
+   "cues": [
+    [
+     0.0,
+     "closed"
+    ],
+    [
+     0.4167,
+     "open"
+    ],
+    [
+     0.6667,
+     "half"
+    ],
+    [
+     0.75,
+     "open"
+    ],
+    [
+     0.9167,
+     "half"
+    ],
+    [
+     1.0,
+     "closed"
+    ],
+    [
+     1.25,
+     "half"
+    ],
+    [
+     1.3333,
+     "open"
+    ],
+    [
+     1.4167,
+     "half"
+    ],
+    [
+     1.5,
+     "open"
+    ],
+    [
+     1.6667,
+     "half"
+    ],
+    [
+     2.0,
+     "closed"
+    ],
+    [
+     2.25,
+     "open"
+    ],
+    [
+     2.4167,
+     "half"
+    ],
+    [
+     2.6667,
+     "open"
+    ],
+    [
+     2.9167,
+     "half"
+    ],
+    [
+     3.0833,
+     "closed"
+    ],
+    [
+     3.1667,
+     "open"
+    ],
+    [
+     3.25,
+     "half"
+    ],
+    [
+     3.3333,
+     "closed"
+    ]
+   ]
+  },
+  {
+   "id": "05",
+   "char": "tourist",
+   "text": "那……只看不摸呢？",
+   "t": 18.261,
+   "audio": "audio/scripts/s1/05_tourist.mp3",
+   "tts": {
+    "provider": "fal-ai/minimax/speech-2.8-hd",
+    "voice_id": "male-qn-daxuesheng",
+    "speed": 1.05,
+    "emotion": "neutral"
+   },
+   "dur": 2.4729,
+   "cues": [
+    [
+     0.0,
+     "closed"
+    ],
+    [
+     0.3333,
+     "open"
+    ],
+    [
+     0.4167,
+     "half"
+    ],
+    [
+     0.5,
+     "open"
+    ],
+    [
+     0.5833,
+     "half"
+    ],
+    [
+     0.6667,
+     "closed"
+    ],
+    [
+     1.1667,
+     "half"
+    ],
+    [
+     1.25,
+     "open"
+    ],
+    [
+     1.3333,
+     "half"
+    ],
+    [
+     1.4167,
+     "open"
+    ],
+    [
+     1.6667,
+     "half"
+    ],
+    [
+     1.75,
+     "open"
+    ],
+    [
+     1.9167,
+     "half"
+    ],
+    [
+     2.0833,
+     "closed"
+    ]
+   ]
+  },
+  {
+   "id": "06",
+   "char": "boss",
+   "text": "看也要錢。本喵的美貌不是免費的。",
+   "t": 21.084,
+   "audio": "audio/scripts/s1/06_boss.mp3",
+   "tts": {
+    "provider": "fal-ai/minimax/speech-2.8-hd",
+    "voice_id": "male-qn-badao",
+    "speed": 0.95,
+    "emotion": "neutral"
+   },
+   "dur": 3.7,
+   "cues": [
+    [
+     0.0,
+     "closed"
+    ],
+    [
+     0.3333,
+     "half"
+    ],
+    [
+     0.4167,
+     "open"
+    ],
+    [
+     0.6667,
+     "half"
+    ],
+    [
+     0.8333,
+     "open"
+    ],
+    [
+     0.9167,
+     "half"
+    ],
+    [
+     1.1667,
+     "closed"
+    ],
+    [
+     1.5,
+     "open"
+    ],
+    [
+     1.6667,
+     "half"
+    ],
+    [
+     1.75,
+     "open"
+    ],
+    [
+     1.9167,
+     "half"
+    ],
+    [
+     2.0,
+     "open"
+    ],
+    [
+     2.0833,
+     "half"
+    ],
+    [
+     2.1667,
+     "open"
+    ],
+    [
+     2.3333,
+     "closed"
+    ],
+    [
+     2.5,
+     "open"
+    ],
+    [
+     2.6667,
+     "half"
+    ],
+    [
+     2.75,
+     "open"
+    ],
+    [
+     2.8333,
+     "half"
+    ],
+    [
+     2.9167,
+     "closed"
+    ],
+    [
+     3.0,
+     "half"
+    ],
+    [
+     3.1667,
+     "closed"
+    ]
+   ]
+  },
+  {
+   "id": "07",
+   "char": "ama",
+   "text": "少年仔，別理牠，牠每天都這樣騙觀光客。",
+   "t": 25.134,
+   "audio": "audio/scripts/s1/07_ama.mp3",
+   "tts": {
+    "provider": "fal-ai/minimax/speech-2.8-hd",
+    "voice_id": "female-chengshu",
+    "speed": 0.9,
+    "emotion": "happy"
+   },
+   "dur": 5.4,
+   "cues": [
+    [
+     0.0,
+     "closed"
+    ],
+    [
+     0.4167,
+     "half"
+    ],
+    [
+     0.5,
+     "open"
+    ],
+    [
+     0.6667,
+     "half"
+    ],
+    [
+     0.75,
+     "open"
+    ],
+    [
+     0.9167,
+     "half"
+    ],
+    [
+     1.25,
+     "closed"
+    ],
+    [
+     1.5,
+     "half"
+    ],
+    [
+     1.5833,
+     "open"
+    ],
+    [
+     1.6667,
+     "half"
+    ],
+    [
+     1.75,
+     "open"
+    ],
+    [
+     1.9167,
+     "half"
+    ],
+    [
+     2.0,
+     "closed"
+    ],
+    [
+     2.0833,
+     "half"
+    ],
+    [
+     2.1667,
+     "closed"
+    ],
+    [
+     2.8333,
+     "half"
+    ],
+    [
+     2.9167,
+     "open"
+    ],
+    [
+     3.1667,
+     "half"
+    ],
+    [
+     3.25,
+     "closed"
+    ],
+    [
+     3.3333,
+     "open"
+    ],
+    [
+     3.4167,
+     "half"
+    ],
+    [
+     3.5,
+     "open"
+    ],
+    [
+     3.6667,
+     "half"
+    ],
+    [
+     3.75,
+     "open"
+    ],
+    [
+     3.9167,
+     "half"
+    ],
+    [
+     4.0833,
+     "open"
+    ],
+    [
+     4.1667,
+     "half"
+    ],
+    [
+     4.25,
+     "open"
+    ],
+    [
+     4.3333,
+     "half"
+    ],
+    [
+     4.5,
+     "open"
+    ],
+    [
+     4.5833,
+     "half"
+    ],
+    [
+     4.75,
+     "open"
+    ],
+    [
+     4.8333,
+     "half"
+    ],
+    [
+     4.9167,
+     "closed"
+    ]
+   ]
+  },
+  {
+   "id": "08",
+   "char": "boss",
+   "text": "阿嬤！說好的業務機密呢！",
+   "t": 30.884,
+   "audio": "audio/scripts/s1/08_boss.mp3",
+   "tts": {
+    "provider": "fal-ai/minimax/speech-2.8-hd",
+    "voice_id": "male-qn-badao",
+    "speed": 0.95,
+    "emotion": "angry"
+   },
+   "dur": 2.9007,
+   "cues": [
+    [
+     0.0,
+     "closed"
+    ],
+    [
+     0.3333,
+     "open"
+    ],
+    [
+     0.4167,
+     "half"
+    ],
+    [
+     0.5,
+     "open"
+    ],
+    [
+     0.5833,
+     "half"
+    ],
+    [
+     0.6667,
+     "closed"
+    ],
+    [
+     1.0833,
+     "half"
+    ],
+    [
+     1.25,
+     "open"
+    ],
+    [
+     1.4167,
+     "half"
+    ],
+    [
+     1.5,
+     "open"
+    ],
+    [
+     1.6667,
+     "half"
+    ],
+    [
+     1.75,
+     "open"
+    ],
+    [
+     1.9167,
+     "half"
+    ],
+    [
+     2.0833,
+     "open"
+    ],
+    [
+     2.1667,
+     "half"
+    ],
+    [
+     2.25,
+     "open"
+    ],
+    [
+     2.4167,
+     "closed"
+    ]
+   ]
+  },
+  {
+   "id": "09",
+   "char": "tourist",
+   "text": "好啦好啦，給你一罐……",
+   "t": 34.135,
+   "audio": "audio/scripts/s1/09_tourist.mp3",
+   "tts": {
+    "provider": "fal-ai/minimax/speech-2.8-hd",
+    "voice_id": "male-qn-daxuesheng",
+    "speed": 1.05,
+    "emotion": "neutral"
+   },
+   "dur": 2.4729,
+   "cues": [
+    [
+     0.0,
+     "closed"
+    ],
+    [
+     0.4167,
+     "open"
+    ],
+    [
+     0.5833,
+     "half"
+    ],
+    [
+     0.6667,
+     "open"
+    ],
+    [
+     0.8333,
+     "half"
+    ],
+    [
+     0.9167,
+     "closed"
+    ],
+    [
+     1.5,
+     "open"
+    ],
+    [
+     1.6667,
+     "half"
+    ],
+    [
+     1.9167,
+     "open"
+    ],
+    [
+     2.0,
+     "half"
+    ],
+    [
+     2.0833,
+     "closed"
+    ]
+   ]
+  },
+  {
+   "id": "10",
+   "char": "boss",
+   "text": "成交。下一位——",
+   "t": 36.958,
+   "audio": "audio/scripts/s1/10_boss.mp3",
+   "tts": {
+    "provider": "fal-ai/minimax/speech-2.8-hd",
+    "voice_id": "male-qn-badao",
+    "speed": 0.95,
+    "emotion": "happy"
+   },
+   "dur": 1.9,
+   "cues": [
+    [
+     0.0,
+     "closed"
+    ],
+    [
+     0.3333,
+     "half"
+    ],
+    [
+     0.4167,
+     "open"
+    ],
+    [
+     0.6667,
+     "half"
+    ],
+    [
+     0.75,
+     "closed"
+    ],
+    [
+     1.0,
+     "open"
+    ],
+    [
+     1.1667,
+     "half"
+    ],
+    [
+     1.25,
+     "open"
+    ],
+    [
+     1.4167,
+     "half"
+    ],
+    [
+     1.5,
+     "closed"
+    ]
+   ]
+  }
+ ],
+ "blinks": [
+  {
+   "char": "boss",
+   "t": 1.018,
+   "frames": 2
+  },
+  {
+   "char": "ama",
+   "t": 1.215,
+   "frames": 2
+  },
+  {
+   "char": "tourist",
+   "t": 2.146,
+   "frames": 2
+  },
+  {
+   "char": "boss",
+   "t": 3.954,
+   "frames": 2
+  },
+  {
+   "char": "ama",
+   "t": 4.356,
+   "frames": 2
+  },
+  {
+   "char": "tourist",
+   "t": 6.087,
+   "frames": 2
+  },
+  {
+   "char": "ama",
+   "t": 7.796,
+   "frames": 2
+  },
+  {
+   "char": "boss",
+   "t": 8.903,
+   "frames": 2
+  },
+  {
+   "char": "tourist",
+   "t": 9.32,
+   "frames": 2
+  },
+  {
+   "char": "ama",
+   "t": 11.801,
+   "frames": 2
+  },
+  {
+   "char": "tourist",
+   "t": 12.93,
+   "frames": 2
+  },
+  {
+   "char": "boss",
+   "t": 13.241,
+   "frames": 2
+  },
+  {
+   "char": "ama",
+   "t": 16.277,
+   "frames": 2
+  },
+  {
+   "char": "tourist",
+   "t": 16.375,
+   "frames": 2
+  },
+  {
+   "char": "boss",
+   "t": 17.188,
+   "frames": 2
+  },
+  {
+   "char": "ama",
+   "t": 19.241,
+   "frames": 2
+  },
+  {
+   "char": "tourist",
+   "t": 20.351,
+   "frames": 2
+  },
+  {
+   "char": "boss",
+   "t": 20.88,
+   "frames": 2
+  },
+  {
+   "char": "tourist",
+   "t": 23.803,
+   "frames": 2
+  },
+  {
+   "char": "ama",
+   "t": 24.05,
+   "frames": 2
+  },
+  {
+   "char": "boss",
+   "t": 24.706,
+   "frames": 2
+  },
+  {
+   "char": "boss",
+   "t": 28.034,
+   "frames": 2
+  },
+  {
+   "char": "ama",
+   "t": 28.068,
+   "frames": 2
+  },
+  {
+   "char": "tourist",
+   "t": 28.755,
+   "frames": 2
+  },
+  {
+   "char": "boss",
+   "t": 32.051,
+   "frames": 2
+  },
+  {
+   "char": "tourist",
+   "t": 32.099,
+   "frames": 2
+  },
+  {
+   "char": "ama",
+   "t": 32.235,
+   "frames": 2
+  },
+  {
+   "char": "boss",
+   "t": 36.457,
+   "frames": 2
+  },
+  {
+   "char": "ama",
+   "t": 36.532,
+   "frames": 2
+  },
+  {
+   "char": "tourist",
+   "t": 36.83,
+   "frames": 2
+  },
+  {
+   "char": "boss",
+   "t": 39.824,
+   "frames": 2
+  }
+ ],
+ "camera": [],
+ "effects": {
+  "speedlines": []
+ },
+ "characters": {
+  "boss": {
+   "name": "花礦長",
+   "name_en": "Chief Hana",
+   "x": 760,
+   "y": 247,
+   "scale": 0.526,
+   "z": 45,
+   "breath": {
+    "period": 3.2,
+    "amp": 3,
+    "phase": 0.6
+   },
+   "sub_color": [
+    255,
+    214,
+    150
+   ],
+   "take": "a",
+   "cels": {
+    "stand_closed": "assets/characters/boss/stand_closed.png",
+    "stand_half": "assets/characters/boss/stand_half.png",
+    "stand_open": "assets/characters/boss/stand_open.png",
+    "stand_blink": "assets/characters/boss/stand_blink.png",
+    "smug_closed": "assets/characters/boss/smug_closed.png",
+    "smug_open": "assets/characters/boss/smug_open.png",
+    "demand_closed": "assets/characters/boss/demand_closed.png",
+    "demand_half": "assets/characters/boss/demand_half.png",
+    "demand_open": "assets/characters/boss/demand_open.png"
+   },
+   "faces": {
+    "default": {
+     "closed": "stand_closed",
+     "half": "stand_half",
+     "open": "stand_open",
+     "blink": "stand_blink"
+    },
+    "smug": {
+     "closed": "smug_closed",
+     "open": "smug_open"
+    },
+    "demand": {
+     "closed": "demand_closed",
+     "half": "demand_half",
+     "open": "demand_open"
+    }
+   },
+   "actions": {}
+  },
+  "tourist": {
+   "name": "小佑",
+   "name_en": "Yu",
+   "x": 180,
+   "y": 211,
+   "scale": 0.55,
+   "z": 60,
+   "show": [
+    0.4,
+    null
+   ],
+   "breath": {
+    "period": 3.4,
+    "amp": 2,
+    "phase": 0.0
+   },
+   "sub_color": [
+    255,
+    255,
+    255
+   ],
+   "take": "a",
+   "cels": {
+    "stand_closed": "assets/characters/tourist/stand_closed.png",
+    "stand_half": "assets/characters/tourist/stand_half.png",
+    "stand_open": "assets/characters/tourist/stand_open.png",
+    "stand_blink": "assets/characters/tourist/stand_blink.png",
+    "shocked_closed": "assets/characters/tourist/shocked_closed.png",
+    "shocked_open": "assets/characters/tourist/shocked_open.png",
+    "walk_01": "assets/characters/tourist/walk_01.png",
+    "walk_02": "assets/characters/tourist/walk_02.png",
+    "walk_03": "assets/characters/tourist/walk_03.png",
+    "walk_04": "assets/characters/tourist/walk_04.png"
+   },
+   "faces": {
+    "default": {
+     "closed": "stand_closed",
+     "half": "stand_half",
+     "open": "stand_open",
+     "blink": "stand_blink"
+    },
+    "shocked": {
+     "closed": "shocked_closed",
+     "open": "shocked_open"
+    }
+   },
+   "actions": {
+    "walk": {
+     "frames": [
+      "walk_01",
+      "walk_02",
+      "walk_03",
+      "walk_04"
+     ],
+     "hold": 3,
+     "loop": true,
+     "align": "average",
+     "breath": false
+    },
+    "stop": {
+     "frames": [
+      "stand_closed"
+     ],
+     "hold": 3,
+     "loop": false,
+     "align": "each"
+    }
+   }
+  },
+  "ama": {
+   "name": "阿嬤",
+   "name_en": "Grandma",
+   "x": 1442,
+   "y": 213,
+   "scale": 0.466,
+   "z": 10,
+   "clip_y": 918,
+   "breath": {
+    "period": 4.0,
+    "amp": 2,
+    "phase": 1.3
+   },
+   "sub_color": [
+    190,
+    235,
+    200
+   ],
+   "take": "a",
+   "cels": {
+    "stand_closed": "assets/characters/ama/stand_closed.png",
+    "stand_half": "assets/characters/ama/stand_half.png",
+    "stand_open": "assets/characters/ama/stand_open.png",
+    "stand_blink": "assets/characters/ama/stand_blink.png",
+    "work_a": "assets/characters/ama/work_a.png",
+    "work_b": "assets/characters/ama/work_b.png"
+   },
+   "faces": {
+    "default": {
+     "closed": "stand_closed",
+     "half": "stand_half",
+     "open": "stand_open",
+     "blink": "stand_blink"
+    }
+   },
+   "actions": {
+    "work": {
+     "frames": [
+      "work_a",
+      "work_b"
+     ],
+     "hold": 2,
+     "loop": true,
+     "align": "topleft"
+    }
+   }
+  },
+  "stray": {
+   "name": "路過的貓",
+   "name_en": "Passing cat",
+   "x": 2200,
+   "y": 674,
+   "scale": 0.26,
+   "z": 30,
+   "show": [
+    0,
+    null
+   ],
+   "breath": {
+    "period": 3.6,
+    "amp": 0,
+    "phase": 0
+   },
+   "sub_color": [
+    255,
+    255,
+    255
+   ],
+   "cels": {
+    "walk_01": "assets/characters/stray/walk_01.png",
+    "walk_02": "assets/characters/stray/walk_02.png",
+    "walk_03": "assets/characters/stray/walk_03.png",
+    "walk_04": "assets/characters/stray/walk_04.png"
+   },
+   "faces": {},
+   "actions": {
+    "walk": {
+     "frames": [
+      "walk_01",
+      "walk_02",
+      "walk_03",
+      "walk_04"
+     ],
+     "hold": 2,
+     "loop": true,
+     "align": "topleft",
+     "bob": 2,
+     "breath": false
+    }
+   }
+  }
+ },
+ "vertical": {
+  "zoom": 1.0,
+  "ease": 0.35,
+  "lead": 0.15,
+  "react": true,
+  "offset_x": 0,
+  "sub_y": 0.74,
+  "sub_size": 64
+ },
+ "variants": {
+  "script": "s1",
+  "weather": "sunny",
+  "bg": "bridge",
+  "boss": "worker",
+  "stray": "tabby"
+ }
+}

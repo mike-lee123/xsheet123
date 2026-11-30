@@ -1,0 +1,5 @@
+# Intermediate files from tools/cel_tools.py and tools/white_cutout.py: rebuilt from the Gemini originals in
+# docs/source with the commands in PROMPTS.md, so they are not kept in git.
+docs/source/*_full.png
+docs/source/*_cutout.png
+docs/source/*_alpha.png

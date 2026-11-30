@@ -1,0 +1,3746 @@
+{
+ "slots": [
+  {
+   "id": "script",
+   "name": {
+    "zh": "劇本",
+    "en": "Script"
+   },
+   "options": [
+    {
+     "id": "s1",
+     "name": {
+      "zh": "罐罐通行稅篇",
+      "en": "The Can Toll"
+     },
+     "patch": {
+      "title": "猴硐貓村・罐罐通行稅篇 / The Can Toll",
+      "duration": 40.36,
+      "dialogue": [
+       {
+        "id": "01",
+        "char": "tourist",
+        "text": "哇——這就是傳說中的貓村！",
+        "t": 2.8,
+        "audio": "audio/scripts/s1/01_tourist.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-daxuesheng",
+         "speed": 1.05,
+         "emotion": "happy"
+        },
+        "dur": 2.9605,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.3333,
+          "open"
+         ],
+         [
+          0.4167,
+          "half"
+         ],
+         [
+          0.5833,
+          "closed"
+         ],
+         [
+          1.25,
+          "half"
+         ],
+         [
+          1.3333,
+          "open"
+         ],
+         [
+          1.4167,
+          "half"
+         ],
+         [
+          1.5,
+          "open"
+         ],
+         [
+          1.6667,
+          "half"
+         ],
+         [
+          1.75,
+          "open"
+         ],
+         [
+          1.9167,
+          "half"
+         ],
+         [
+          2.0,
+          "open"
+         ],
+         [
+          2.1667,
+          "half"
+         ],
+         [
+          2.25,
+          "open"
+         ],
+         [
+          2.3333,
+          "half"
+         ],
+         [
+          2.4167,
+          "open"
+         ],
+         [
+          2.5833,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "02",
+        "char": "boss",
+        "text": "站住。本礦長在此，要過橋，先繳罐罐稅。",
+        "t": 6.111,
+        "audio": "audio/scripts/s1/02_boss.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-badao",
+         "speed": 0.95,
+         "emotion": "neutral"
+        },
+        "dur": 4.5,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.3333,
+          "half"
+         ],
+         [
+          0.4167,
+          "open"
+         ],
+         [
+          0.5833,
+          "half"
+         ],
+         [
+          0.75,
+          "closed"
+         ],
+         [
+          1.1667,
+          "open"
+         ],
+         [
+          1.4167,
+          "half"
+         ],
+         [
+          1.5,
+          "open"
+         ],
+         [
+          1.6667,
+          "half"
+         ],
+         [
+          1.75,
+          "open"
+         ],
+         [
+          1.8333,
+          "half"
+         ],
+         [
+          2.0833,
+          "closed"
+         ],
+         [
+          2.3333,
+          "open"
+         ],
+         [
+          2.4167,
+          "half"
+         ],
+         [
+          2.5,
+          "open"
+         ],
+         [
+          2.5833,
+          "half"
+         ],
+         [
+          2.9167,
+          "closed"
+         ],
+         [
+          3.1667,
+          "open"
+         ],
+         [
+          3.4167,
+          "half"
+         ],
+         [
+          3.5833,
+          "open"
+         ],
+         [
+          3.6667,
+          "half"
+         ],
+         [
+          3.75,
+          "open"
+         ],
+         [
+          3.8333,
+          "half"
+         ],
+         [
+          3.9167,
+          "open"
+         ],
+         [
+          4.0,
+          "half"
+         ],
+         [
+          4.0833,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "03",
+        "char": "tourist",
+        "text": "蛤？過個橋也要收過路費？",
+        "t": 10.96,
+        "audio": "audio/scripts/s1/03_tourist.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-daxuesheng",
+         "speed": 1.05,
+         "emotion": "surprised"
+        },
+        "dur": 2.9007,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.3333,
+          "open"
+         ],
+         [
+          0.4167,
+          "half"
+         ],
+         [
+          0.5833,
+          "closed"
+         ],
+         [
+          1.0833,
+          "open"
+         ],
+         [
+          1.1667,
+          "half"
+         ],
+         [
+          1.25,
+          "open"
+         ],
+         [
+          1.3333,
+          "half"
+         ],
+         [
+          1.4167,
+          "open"
+         ],
+         [
+          1.6667,
+          "half"
+         ],
+         [
+          1.75,
+          "open"
+         ],
+         [
+          1.8333,
+          "half"
+         ],
+         [
+          1.9167,
+          "open"
+         ],
+         [
+          2.1667,
+          "half"
+         ],
+         [
+          2.3333,
+          "open"
+         ],
+         [
+          2.4167,
+          "half"
+         ],
+         [
+          2.5,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "04",
+        "char": "boss",
+        "text": "一人一罐，拍照另計，摸頭三罐起跳。",
+        "t": 14.211,
+        "audio": "audio/scripts/s1/04_boss.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-badao",
+         "speed": 0.95,
+         "emotion": "neutral"
+        },
+        "dur": 3.7,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.4167,
+          "open"
+         ],
+         [
+          0.6667,
+          "half"
+         ],
+         [
+          0.75,
+          "open"
+         ],
+         [
+          0.9167,
+          "half"
+         ],
+         [
+          1.0,
+          "closed"
+         ],
+         [
+          1.25,
+          "half"
+         ],
+         [
+          1.3333,
+          "open"
+         ],
+         [
+          1.4167,
+          "half"
+         ],
+         [
+          1.5,
+          "open"
+         ],
+         [
+          1.6667,
+          "half"
+         ],
+         [
+          2.0,
+          "closed"
+         ],
+         [
+          2.25,
+          "open"
+         ],
+         [
+          2.4167,
+          "half"
+         ],
+         [
+          2.6667,
+          "open"
+         ],
+         [
+          2.9167,
+          "half"
+         ],
+         [
+          3.0833,
+          "closed"
+         ],
+         [
+          3.1667,
+          "open"
+         ],
+         [
+          3.25,
+          "half"
+         ],
+         [
+          3.3333,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "05",
+        "char": "tourist",
+        "text": "那……只看不摸呢？",
+        "t": 18.261,
+        "audio": "audio/scripts/s1/05_tourist.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-daxuesheng",
+         "speed": 1.05,
+         "emotion": "neutral"
+        },
+        "dur": 2.4729,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.3333,
+          "open"
+         ],
+         [
+          0.4167,
+          "half"
+         ],
+         [
+          0.5,
+          "open"
+         ],
+         [
+          0.5833,
+          "half"
+         ],
+         [
+          0.6667,
+          "closed"
+         ],
+         [
+          1.1667,
+          "half"
+         ],
+         [
+          1.25,
+          "open"
+         ],
+         [
+          1.3333,
+          "half"
+         ],
+         [
+          1.4167,
+          "open"
+         ],
+         [
+          1.6667,
+          "half"
+         ],
+         [
+          1.75,
+          "open"
+         ],
+         [
+          1.9167,
+          "half"
+         ],
+         [
+          2.0833,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "06",
+        "char": "boss",
+        "text": "看也要錢。本喵的美貌不是免費的。",
+        "t": 21.084,
+        "audio": "audio/scripts/s1/06_boss.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-badao",
+         "speed": 0.95,
+         "emotion": "neutral"
+        },
+        "dur": 3.7,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.3333,
+          "half"
+         ],
+         [
+          0.4167,
+          "open"
+         ],
+         [
+          0.6667,
+          "half"
+         ],
+         [
+          0.8333,
+          "open"
+         ],
+         [
+          0.9167,
+          "half"
+         ],
+         [
+          1.1667,
+          "closed"
+         ],
+         [
+          1.5,
+          "open"
+         ],
+         [
+          1.6667,
+          "half"
+         ],
+         [
+          1.75,
+          "open"
+         ],
+         [
+          1.9167,
+          "half"
+         ],
+         [
+          2.0,
+          "open"
+         ],
+         [
+          2.0833,
+          "half"
+         ],
+         [
+          2.1667,
+          "open"
+         ],
+         [
+          2.3333,
+          "closed"
+         ],
+         [
+          2.5,
+          "open"
+         ],
+         [
+          2.6667,
+          "half"
+         ],
+         [
+          2.75,
+          "open"
+         ],
+         [
+          2.8333,
+          "half"
+         ],
+         [
+          2.9167,
+          "closed"
+         ],
+         [
+          3.0,
+          "half"
+         ],
+         [
+          3.1667,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "07",
+        "char": "ama",
+        "text": "少年仔，別理牠，牠每天都這樣騙觀光客。",
+        "t": 25.134,
+        "audio": "audio/scripts/s1/07_ama.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "female-chengshu",
+         "speed": 0.9,
+         "emotion": "happy"
+        },
+        "dur": 5.4,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.4167,
+          "half"
+         ],
+         [
+          0.5,
+          "open"
+         ],
+         [
+          0.6667,
+          "half"
+         ],
+         [
+          0.75,
+          "open"
+         ],
+         [
+          0.9167,
+          "half"
+         ],
+         [
+          1.25,
+          "closed"
+         ],
+         [
+          1.5,
+          "half"
+         ],
+         [
+          1.5833,
+          "open"
+         ],
+         [
+          1.6667,
+          "half"
+         ],
+         [
+          1.75,
+          "open"
+         ],
+         [
+          1.9167,
+          "half"
+         ],
+         [
+          2.0,
+          "closed"
+         ],
+         [
+          2.0833,
+          "half"
+         ],
+         [
+          2.1667,
+          "closed"
+         ],
+         [
+          2.8333,
+          "half"
+         ],
+         [
+          2.9167,
+          "open"
+         ],
+         [
+          3.1667,
+          "half"
+         ],
+         [
+          3.25,
+          "closed"
+         ],
+         [
+          3.3333,
+          "open"
+         ],
+         [
+          3.4167,
+          "half"
+         ],
+         [
+          3.5,
+          "open"
+         ],
+         [
+          3.6667,
+          "half"
+         ],
+         [
+          3.75,
+          "open"
+         ],
+         [
+          3.9167,
+          "half"
+         ],
+         [
+          4.0833,
+          "open"
+         ],
+         [
+          4.1667,
+          "half"
+         ],
+         [
+          4.25,
+          "open"
+         ],
+         [
+          4.3333,
+          "half"
+         ],
+         [
+          4.5,
+          "open"
+         ],
+         [
+          4.5833,
+          "half"
+         ],
+         [
+          4.75,
+          "open"
+         ],
+         [
+          4.8333,
+          "half"
+         ],
+         [
+          4.9167,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "08",
+        "char": "boss",
+        "text": "阿嬤！說好的業務機密呢！",
+        "t": 30.884,
+        "audio": "audio/scripts/s1/08_boss.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-badao",
+         "speed": 0.95,
+         "emotion": "angry"
+        },
+        "dur": 2.9007,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.3333,
+          "open"
+         ],
+         [
+          0.4167,
+          "half"
+         ],
+         [
+          0.5,
+          "open"
+         ],
+         [
+          0.5833,
+          "half"
+         ],
+         [
+          0.6667,
+          "closed"
+         ],
+         [
+          1.0833,
+          "half"
+         ],
+         [
+          1.25,
+          "open"
+         ],
+         [
+          1.4167,
+          "half"
+         ],
+         [
+          1.5,
+          "open"
+         ],
+         [
+          1.6667,
+          "half"
+         ],
+         [
+          1.75,
+          "open"
+         ],
+         [
+          1.9167,
+          "half"
+         ],
+         [
+          2.0833,
+          "open"
+         ],
+         [
+          2.1667,
+          "half"
+         ],
+         [
+          2.25,
+          "open"
+         ],
+         [
+          2.4167,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "09",
+        "char": "tourist",
+        "text": "好啦好啦，給你一罐……",
+        "t": 34.135,
+        "audio": "audio/scripts/s1/09_tourist.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-daxuesheng",
+         "speed": 1.05,
+         "emotion": "neutral"
+        },
+        "dur": 2.4729,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.4167,
+          "open"
+         ],
+         [
+          0.5833,
+          "half"
+         ],
+         [
+          0.6667,
+          "open"
+         ],
+         [
+          0.8333,
+          "half"
+         ],
+         [
+          0.9167,
+          "closed"
+         ],
+         [
+          1.5,
+          "open"
+         ],
+         [
+          1.6667,
+          "half"
+         ],
+         [
+          1.9167,
+          "open"
+         ],
+         [
+          2.0,
+          "half"
+         ],
+         [
+          2.0833,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "10",
+        "char": "boss",
+        "text": "成交。下一位——",
+        "t": 36.958,
+        "audio": "audio/scripts/s1/10_boss.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-badao",
+         "speed": 0.95,
+         "emotion": "happy"
+        },
+        "dur": 1.9,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.3333,
+          "half"
+         ],
+         [
+          0.4167,
+          "open"
+         ],
+         [
+          0.6667,
+          "half"
+         ],
+         [
+          0.75,
+          "closed"
+         ],
+         [
+          1.0,
+          "open"
+         ],
+         [
+          1.1667,
+          "half"
+         ],
+         [
+          1.25,
+          "open"
+         ],
+         [
+          1.4167,
+          "half"
+         ],
+         [
+          1.5,
+          "closed"
+         ]
+        ]
+       }
+      ],
+      "clips": [
+       {
+        "char": "ama",
+        "action": "work",
+        "t0": 0,
+        "t1": 2.9
+       },
+       {
+        "char": "boss",
+        "face": "smug",
+        "t0": 36.958,
+        "t1": 40.36
+       },
+       {
+        "char": "tourist",
+        "action": "walk",
+        "t0": 0.4,
+        "t1": 2.5,
+        "move": {
+         "from": [
+          -1000,
+          0
+         ]
+        }
+       },
+       {
+        "char": "tourist",
+        "action": "stop",
+        "t0": 2.5,
+        "t1": 2.75
+       },
+       {
+        "char": "stray",
+        "action": "walk",
+        "t0": 14.13,
+        "t1": 23.130000000000003,
+        "move": {
+         "from": [
+          -2520,
+          0
+         ],
+         "to": [
+          0,
+          0
+         ]
+        }
+       },
+       {
+        "char": "tourist",
+        "face": "shocked",
+        "t0": 10.96,
+        "t1": 14.66
+       },
+       {
+        "char": "boss",
+        "face": "demand",
+        "t0": 6.111,
+        "t1": 11.11
+       },
+       {
+        "char": "boss",
+        "face": "demand",
+        "t0": 14.211,
+        "t1": 18.41
+       }
+      ],
+      "blinks": [
+       {
+        "char": "boss",
+        "t": 1.018,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 1.215,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 2.146,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 3.954,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 4.356,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 6.087,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 7.796,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 8.903,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 9.32,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 11.801,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 12.93,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 13.241,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 16.277,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 16.375,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 17.188,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 19.241,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 20.351,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 20.88,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 23.803,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 24.05,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 24.706,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 28.034,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 28.068,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 28.755,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 32.051,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 32.099,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 32.235,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 36.457,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 36.532,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 36.83,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 39.824,
+        "frames": 2
+       }
+      ]
+     },
+     "defaults": {
+      "bg": "bridge",
+      "weather": "sunny"
+     },
+     "desc": {
+      "zh": "換掉對白、時間軸和片長（也會帶入預設背景與天氣）",
+      "en": "Replaces dialogue, clips and length"
+     }
+    },
+    {
+     "id": "s2",
+     "name": {
+      "zh": "九份芋圓搶奪戰",
+      "en": "The Taro Ball Heist"
+     },
+     "patch": {
+      "title": "猴硐貓村・九份芋圓搶奪戰 / The Taro Ball Heist",
+      "duration": 36.83,
+      "dialogue": [
+       {
+        "id": "01",
+        "char": "ama",
+        "text": "熱騰騰的芋圓來囉——",
+        "t": 2.8,
+        "audio": "audio/scripts/s2/01_ama.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "female-chengshu",
+         "speed": 0.9,
+         "emotion": "happy"
+        },
+        "dur": 2.7,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.4167,
+          "half"
+         ],
+         [
+          0.5,
+          "open"
+         ],
+         [
+          0.6667,
+          "half"
+         ],
+         [
+          1.25,
+          "open"
+         ],
+         [
+          1.4167,
+          "half"
+         ],
+         [
+          1.5,
+          "open"
+         ],
+         [
+          1.5833,
+          "half"
+         ],
+         [
+          1.6667,
+          "open"
+         ],
+         [
+          1.8333,
+          "half"
+         ],
+         [
+          2.0,
+          "open"
+         ],
+         [
+          2.1667,
+          "half"
+         ],
+         [
+          2.25,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "02",
+        "char": "tourist",
+        "text": "謝謝阿嬤！下雨天吃這個最對了。",
+        "t": 5.85,
+        "audio": "audio/scripts/s2/02_tourist.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-daxuesheng",
+         "speed": 1.05,
+         "emotion": "happy"
+        },
+        "dur": 3.4482,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.4167,
+          "open"
+         ],
+         [
+          0.6667,
+          "half"
+         ],
+         [
+          0.75,
+          "open"
+         ],
+         [
+          0.8333,
+          "half"
+         ],
+         [
+          0.9167,
+          "open"
+         ],
+         [
+          1.0833,
+          "closed"
+         ],
+         [
+          1.6667,
+          "half"
+         ],
+         [
+          1.75,
+          "open"
+         ],
+         [
+          1.9167,
+          "half"
+         ],
+         [
+          2.0833,
+          "open"
+         ],
+         [
+          2.1667,
+          "half"
+         ],
+         [
+          2.25,
+          "open"
+         ],
+         [
+          2.4167,
+          "half"
+         ],
+         [
+          2.5,
+          "closed"
+         ],
+         [
+          2.5833,
+          "open"
+         ],
+         [
+          2.6667,
+          "half"
+         ],
+         [
+          2.75,
+          "open"
+         ],
+         [
+          2.9167,
+          "half"
+         ],
+         [
+          3.0833,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "03",
+        "char": "boss",
+        "text": "咳。這碗芋圓，看起來有點危險。",
+        "t": 9.648,
+        "audio": "audio/scripts/s2/03_boss.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-badao",
+         "speed": 0.95,
+         "emotion": "neutral"
+        },
+        "dur": 4.0,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.4167,
+          "half"
+         ],
+         [
+          0.5,
+          "open"
+         ],
+         [
+          0.5833,
+          "half"
+         ],
+         [
+          0.6667,
+          "closed"
+         ],
+         [
+          1.3333,
+          "half"
+         ],
+         [
+          1.4167,
+          "open"
+         ],
+         [
+          1.6667,
+          "half"
+         ],
+         [
+          1.75,
+          "open"
+         ],
+         [
+          1.9167,
+          "half"
+         ],
+         [
+          2.0833,
+          "open"
+         ],
+         [
+          2.1667,
+          "half"
+         ],
+         [
+          2.25,
+          "closed"
+         ],
+         [
+          2.4167,
+          "half"
+         ],
+         [
+          2.5,
+          "open"
+         ],
+         [
+          2.5833,
+          "half"
+         ],
+         [
+          2.6667,
+          "closed"
+         ],
+         [
+          2.75,
+          "half"
+         ],
+         [
+          2.9167,
+          "open"
+         ],
+         [
+          3.0,
+          "half"
+         ],
+         [
+          3.1667,
+          "open"
+         ],
+         [
+          3.4167,
+          "half"
+         ],
+         [
+          3.5833,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "04",
+        "char": "tourist",
+        "text": "哪裡危險？",
+        "t": 13.998,
+        "audio": "audio/scripts/s2/04_tourist.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-daxuesheng",
+         "speed": 1.05,
+         "emotion": "surprised"
+        },
+        "dur": 1.3,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.25,
+          "half"
+         ],
+         [
+          0.3333,
+          "open"
+         ],
+         [
+          0.4167,
+          "half"
+         ],
+         [
+          0.5,
+          "open"
+         ],
+         [
+          0.6667,
+          "half"
+         ],
+         [
+          0.9167,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "05",
+        "char": "boss",
+        "text": "太燙了。本礦長先幫你試吃。",
+        "t": 15.648,
+        "audio": "audio/scripts/s2/05_boss.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-badao",
+         "speed": 0.95,
+         "emotion": "neutral"
+        },
+        "dur": 3.5875,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.4167,
+          "open"
+         ],
+         [
+          0.5833,
+          "half"
+         ],
+         [
+          0.6667,
+          "open"
+         ],
+         [
+          0.8333,
+          "half"
+         ],
+         [
+          0.9167,
+          "closed"
+         ],
+         [
+          1.6667,
+          "open"
+         ],
+         [
+          1.9167,
+          "half"
+         ],
+         [
+          2.0,
+          "open"
+         ],
+         [
+          2.1667,
+          "half"
+         ],
+         [
+          2.3333,
+          "open"
+         ],
+         [
+          2.4167,
+          "half"
+         ],
+         [
+          2.5,
+          "open"
+         ],
+         [
+          2.6667,
+          "half"
+         ],
+         [
+          2.8333,
+          "open"
+         ],
+         [
+          2.9167,
+          "half"
+         ],
+         [
+          3.0,
+          "open"
+         ],
+         [
+          3.0833,
+          "half"
+         ],
+         [
+          3.1667,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "06",
+        "char": "tourist",
+        "text": "礦長你不是在減肥嗎！",
+        "t": 19.586,
+        "audio": "audio/scripts/s2/06_tourist.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-daxuesheng",
+         "speed": 1.05,
+         "emotion": "surprised"
+        },
+        "dur": 2.3,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.4167,
+          "open"
+         ],
+         [
+          0.6667,
+          "half"
+         ],
+         [
+          0.75,
+          "open"
+         ],
+         [
+          0.9167,
+          "half"
+         ],
+         [
+          1.0,
+          "open"
+         ],
+         [
+          1.1667,
+          "half"
+         ],
+         [
+          1.3333,
+          "open"
+         ],
+         [
+          1.4167,
+          "half"
+         ],
+         [
+          1.6667,
+          "open"
+         ],
+         [
+          1.8333,
+          "half"
+         ],
+         [
+          1.9167,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "07",
+        "char": "boss",
+        "text": "所以我只吃上面那顆最大的。",
+        "t": 22.236,
+        "audio": "audio/scripts/s2/07_boss.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-badao",
+         "speed": 0.95,
+         "emotion": "neutral"
+        },
+        "dur": 3.0,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.4167,
+          "open"
+         ],
+         [
+          0.6667,
+          "half"
+         ],
+         [
+          0.8333,
+          "closed"
+         ],
+         [
+          1.0,
+          "open"
+         ],
+         [
+          1.0833,
+          "half"
+         ],
+         [
+          1.4167,
+          "open"
+         ],
+         [
+          1.6667,
+          "half"
+         ],
+         [
+          1.75,
+          "open"
+         ],
+         [
+          1.9167,
+          "half"
+         ],
+         [
+          2.0,
+          "open"
+         ],
+         [
+          2.0833,
+          "half"
+         ],
+         [
+          2.1667,
+          "open"
+         ],
+         [
+          2.3333,
+          "half"
+         ],
+         [
+          2.5,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "08",
+        "char": "ama",
+        "text": "牠上禮拜也是這樣，試吃了三碗。",
+        "t": 25.586,
+        "audio": "audio/scripts/s2/08_ama.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "female-chengshu",
+         "speed": 0.9,
+         "emotion": "happy"
+        },
+        "dur": 4.0751,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.4167,
+          "half"
+         ],
+         [
+          0.6667,
+          "open"
+         ],
+         [
+          0.8333,
+          "half"
+         ],
+         [
+          0.9167,
+          "open"
+         ],
+         [
+          1.0,
+          "half"
+         ],
+         [
+          1.0833,
+          "open"
+         ],
+         [
+          1.1667,
+          "half"
+         ],
+         [
+          1.3333,
+          "open"
+         ],
+         [
+          1.4167,
+          "half"
+         ],
+         [
+          1.5,
+          "closed"
+         ],
+         [
+          1.5833,
+          "half"
+         ],
+         [
+          1.6667,
+          "open"
+         ],
+         [
+          1.75,
+          "half"
+         ],
+         [
+          1.8333,
+          "open"
+         ],
+         [
+          1.9167,
+          "half"
+         ],
+         [
+          2.1667,
+          "closed"
+         ],
+         [
+          2.5,
+          "half"
+         ],
+         [
+          2.8333,
+          "open"
+         ],
+         [
+          2.9167,
+          "half"
+         ],
+         [
+          3.1667,
+          "open"
+         ],
+         [
+          3.4167,
+          "half"
+         ],
+         [
+          3.5833,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "09",
+        "char": "tourist",
+        "text": "那你試吃的結果呢？",
+        "t": 30.011,
+        "audio": "audio/scripts/s2/09_tourist.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-daxuesheng",
+         "speed": 1.05,
+         "emotion": "neutral"
+        },
+        "dur": 2.0666,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.3333,
+          "open"
+         ],
+         [
+          0.4167,
+          "half"
+         ],
+         [
+          0.5,
+          "open"
+         ],
+         [
+          0.5833,
+          "half"
+         ],
+         [
+          0.6667,
+          "open"
+         ],
+         [
+          0.8333,
+          "half"
+         ],
+         [
+          0.9167,
+          "open"
+         ],
+         [
+          1.0833,
+          "half"
+         ],
+         [
+          1.1667,
+          "open"
+         ],
+         [
+          1.25,
+          "half"
+         ],
+         [
+          1.3333,
+          "open"
+         ],
+         [
+          1.4167,
+          "half"
+         ],
+         [
+          1.6667,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "10",
+        "char": "boss",
+        "text": "結論是……還要再試一碗。",
+        "t": 32.427,
+        "audio": "audio/scripts/s2/10_boss.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-badao",
+         "speed": 0.95,
+         "emotion": "happy"
+        },
+        "dur": 2.9007,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.4167,
+          "open"
+         ],
+         [
+          0.6667,
+          "half"
+         ],
+         [
+          0.8333,
+          "open"
+         ],
+         [
+          0.9167,
+          "half"
+         ],
+         [
+          1.0,
+          "closed"
+         ],
+         [
+          1.25,
+          "half"
+         ],
+         [
+          1.4167,
+          "open"
+         ],
+         [
+          1.6667,
+          "half"
+         ],
+         [
+          1.75,
+          "open"
+         ],
+         [
+          1.9167,
+          "half"
+         ],
+         [
+          2.0,
+          "open"
+         ],
+         [
+          2.1667,
+          "half"
+         ],
+         [
+          2.25,
+          "open"
+         ],
+         [
+          2.4167,
+          "half"
+         ],
+         [
+          2.5,
+          "closed"
+         ]
+        ]
+       }
+      ],
+      "clips": [
+       {
+        "char": "ama",
+        "action": "work",
+        "t0": 0,
+        "t1": 2.9
+       },
+       {
+        "char": "boss",
+        "face": "smug",
+        "t0": 32.427,
+        "t1": 36.83
+       },
+       {
+        "char": "tourist",
+        "action": "walk",
+        "t0": 0.4,
+        "t1": 2.5,
+        "move": {
+         "from": [
+          -1000,
+          0
+         ]
+        }
+       },
+       {
+        "char": "tourist",
+        "action": "stop",
+        "t0": 2.5,
+        "t1": 2.75
+       },
+       {
+        "char": "stray",
+        "action": "walk",
+        "t0": 12.89,
+        "t1": 21.89,
+        "move": {
+         "from": [
+          -2520,
+          0
+         ],
+         "to": [
+          0,
+          0
+         ]
+        }
+       },
+       {
+        "char": "tourist",
+        "face": "shocked",
+        "t0": 19.586,
+        "t1": 22.69
+       },
+       {
+        "char": "boss",
+        "face": "demand",
+        "t0": 15.648,
+        "t1": 19.74
+       }
+      ],
+      "blinks": [
+       {
+        "char": "boss",
+        "t": 1.018,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 1.387,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 2.317,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 3.954,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 4.53,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 5.536,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 8.652,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 8.903,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 9.011,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 11.793,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 12.951,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 13.241,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 15.233,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 16.185,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 17.188,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 19.238,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 19.795,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 20.88,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 23.24,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 23.714,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 24.706,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 26.678,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 27.216,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 28.034,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 30.668,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 31.487,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 32.051,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 35.505,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 35.619,
+        "frames": 2
+       }
+      ]
+     },
+     "defaults": {
+      "bg": "jiufen",
+      "weather": "rainy"
+     },
+     "desc": {
+      "zh": "換掉對白、時間軸和片長（也會帶入預設背景與天氣）",
+      "en": "Replaces dialogue, clips and length"
+     }
+    },
+    {
+     "id": "s3",
+     "name": {
+      "zh": "礦坑夜間導覽篇",
+      "en": "The Night Mine Tour"
+     },
+     "patch": {
+      "title": "猴硐貓村・礦坑夜間導覽篇 / The Night Mine Tour",
+      "duration": 33.39,
+      "dialogue": [
+       {
+        "id": "01",
+        "char": "boss",
+        "text": "各位旅客，歡迎參加礦長的夜間導覽。",
+        "t": 2.8,
+        "audio": "audio/scripts/s3/01_boss.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-badao",
+         "speed": 0.95,
+         "emotion": "neutral"
+        },
+        "dur": 3.5,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.4167,
+          "open"
+         ],
+         [
+          0.6667,
+          "half"
+         ],
+         [
+          0.75,
+          "closed"
+         ],
+         [
+          0.8333,
+          "open"
+         ],
+         [
+          0.9167,
+          "half"
+         ],
+         [
+          1.0,
+          "closed"
+         ],
+         [
+          1.3333,
+          "open"
+         ],
+         [
+          1.4167,
+          "half"
+         ],
+         [
+          1.5,
+          "open"
+         ],
+         [
+          1.6667,
+          "half"
+         ],
+         [
+          1.75,
+          "open"
+         ],
+         [
+          1.9167,
+          "half"
+         ],
+         [
+          2.0,
+          "closed"
+         ],
+         [
+          2.0833,
+          "open"
+         ],
+         [
+          2.1667,
+          "half"
+         ],
+         [
+          2.5,
+          "open"
+         ],
+         [
+          2.6667,
+          "half"
+         ],
+         [
+          2.75,
+          "open"
+         ],
+         [
+          2.9167,
+          "half"
+         ],
+         [
+          3.0,
+          "open"
+         ],
+         [
+          3.0833,
+          "half"
+         ],
+         [
+          3.1667,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "02",
+        "char": "tourist",
+        "text": "只有我一個旅客耶。",
+        "t": 6.65,
+        "audio": "audio/scripts/s3/02_tourist.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-daxuesheng",
+         "speed": 1.05,
+         "emotion": "neutral"
+        },
+        "dur": 1.8692,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.3333,
+          "open"
+         ],
+         [
+          0.4167,
+          "half"
+         ],
+         [
+          0.5,
+          "open"
+         ],
+         [
+          0.6667,
+          "half"
+         ],
+         [
+          0.75,
+          "open"
+         ],
+         [
+          0.9167,
+          "half"
+         ],
+         [
+          1.0833,
+          "closed"
+         ],
+         [
+          1.1667,
+          "half"
+         ],
+         [
+          1.4167,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "03",
+        "char": "boss",
+        "text": "很好，包場。這條鐵道以前每天都在運煤。",
+        "t": 8.869,
+        "audio": "audio/scripts/s3/03_boss.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-badao",
+         "speed": 0.95,
+         "emotion": "neutral"
+        },
+        "dur": 4.5,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.4167,
+          "open"
+         ],
+         [
+          0.5833,
+          "half"
+         ],
+         [
+          0.6667,
+          "open"
+         ],
+         [
+          0.75,
+          "half"
+         ],
+         [
+          0.8333,
+          "closed"
+         ],
+         [
+          1.0,
+          "open"
+         ],
+         [
+          1.1667,
+          "half"
+         ],
+         [
+          1.4167,
+          "closed"
+         ],
+         [
+          1.9167,
+          "open"
+         ],
+         [
+          2.1667,
+          "half"
+         ],
+         [
+          2.25,
+          "closed"
+         ],
+         [
+          2.3333,
+          "half"
+         ],
+         [
+          2.4167,
+          "open"
+         ],
+         [
+          2.5833,
+          "half"
+         ],
+         [
+          2.6667,
+          "closed"
+         ],
+         [
+          2.75,
+          "half"
+         ],
+         [
+          3.0,
+          "open"
+         ],
+         [
+          3.1667,
+          "half"
+         ],
+         [
+          3.25,
+          "closed"
+         ],
+         [
+          3.3333,
+          "open"
+         ],
+         [
+          3.4167,
+          "half"
+         ],
+         [
+          3.5,
+          "open"
+         ],
+         [
+          3.5833,
+          "half"
+         ],
+         [
+          3.6667,
+          "open"
+         ],
+         [
+          3.9167,
+          "half"
+         ],
+         [
+          4.0833,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "04",
+        "char": "tourist",
+        "text": "哇，你怎麼知道？",
+        "t": 13.719,
+        "audio": "audio/scripts/s3/04_tourist.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-daxuesheng",
+         "speed": 1.05,
+         "emotion": "surprised"
+        },
+        "dur": 1.9,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.25,
+          "open"
+         ],
+         [
+          0.4167,
+          "half"
+         ],
+         [
+          0.5,
+          "closed"
+         ],
+         [
+          0.9167,
+          "open"
+         ],
+         [
+          1.1667,
+          "half"
+         ],
+         [
+          1.25,
+          "open"
+         ],
+         [
+          1.4167,
+          "half"
+         ],
+         [
+          1.5,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "05",
+        "char": "boss",
+        "text": "我阿公的阿公的阿公，就是這裡的捕鼠主任。",
+        "t": 15.969,
+        "audio": "audio/scripts/s3/05_boss.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-badao",
+         "speed": 0.95,
+         "emotion": "neutral"
+        },
+        "dur": 3.8545,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.25,
+          "open"
+         ],
+         [
+          0.4167,
+          "half"
+         ],
+         [
+          0.5,
+          "open"
+         ],
+         [
+          0.6667,
+          "half"
+         ],
+         [
+          0.75,
+          "open"
+         ],
+         [
+          0.9167,
+          "half"
+         ],
+         [
+          1.0,
+          "open"
+         ],
+         [
+          1.0833,
+          "half"
+         ],
+         [
+          1.1667,
+          "open"
+         ],
+         [
+          1.4167,
+          "half"
+         ],
+         [
+          1.5,
+          "open"
+         ],
+         [
+          1.5833,
+          "half"
+         ],
+         [
+          1.6667,
+          "open"
+         ],
+         [
+          1.8333,
+          "closed"
+         ],
+         [
+          2.0833,
+          "open"
+         ],
+         [
+          2.1667,
+          "half"
+         ],
+         [
+          2.3333,
+          "open"
+         ],
+         [
+          2.4167,
+          "half"
+         ],
+         [
+          2.5,
+          "open"
+         ],
+         [
+          2.5833,
+          "half"
+         ],
+         [
+          2.75,
+          "closed"
+         ],
+         [
+          2.8333,
+          "open"
+         ],
+         [
+          2.9167,
+          "half"
+         ],
+         [
+          3.0,
+          "open"
+         ],
+         [
+          3.0833,
+          "half"
+         ],
+         [
+          3.3333,
+          "open"
+         ],
+         [
+          3.4167,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "06",
+        "char": "ama",
+        "text": "牠阿公明明是去年才從瑞芳搬來的。",
+        "t": 20.174,
+        "audio": "audio/scripts/s3/06_ama.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "female-chengshu",
+         "speed": 0.9,
+         "emotion": "happy"
+        },
+        "dur": 3.9,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.4167,
+          "half"
+         ],
+         [
+          0.9167,
+          "open"
+         ],
+         [
+          1.1667,
+          "half"
+         ],
+         [
+          1.25,
+          "open"
+         ],
+         [
+          1.3333,
+          "half"
+         ],
+         [
+          1.5,
+          "closed"
+         ],
+         [
+          1.5833,
+          "half"
+         ],
+         [
+          1.75,
+          "open"
+         ],
+         [
+          1.9167,
+          "half"
+         ],
+         [
+          2.4167,
+          "open"
+         ],
+         [
+          2.5833,
+          "half"
+         ],
+         [
+          2.6667,
+          "open"
+         ],
+         [
+          2.75,
+          "half"
+         ],
+         [
+          2.8333,
+          "open"
+         ],
+         [
+          2.9167,
+          "half"
+         ],
+         [
+          3.1667,
+          "closed"
+         ],
+         [
+          3.25,
+          "half"
+         ],
+         [
+          3.4167,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "07",
+        "char": "boss",
+        "text": "……導覽到此結束，請到出口繳導覽費。",
+        "t": 24.424,
+        "audio": "audio/scripts/s3/07_boss.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-badao",
+         "speed": 0.95,
+         "emotion": "neutral"
+        },
+        "dur": 3.8,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.3333,
+          "half"
+         ],
+         [
+          0.4167,
+          "open"
+         ],
+         [
+          0.6667,
+          "half"
+         ],
+         [
+          0.75,
+          "open"
+         ],
+         [
+          0.8333,
+          "half"
+         ],
+         [
+          0.9167,
+          "open"
+         ],
+         [
+          1.0,
+          "half"
+         ],
+         [
+          1.25,
+          "open"
+         ],
+         [
+          1.3333,
+          "half"
+         ],
+         [
+          1.4167,
+          "open"
+         ],
+         [
+          1.5833,
+          "closed"
+         ],
+         [
+          1.75,
+          "half"
+         ],
+         [
+          1.8333,
+          "open"
+         ],
+         [
+          1.9167,
+          "half"
+         ],
+         [
+          2.0,
+          "open"
+         ],
+         [
+          2.1667,
+          "half"
+         ],
+         [
+          2.25,
+          "open"
+         ],
+         [
+          2.4167,
+          "half"
+         ],
+         [
+          2.5,
+          "open"
+         ],
+         [
+          2.5833,
+          "half"
+         ],
+         [
+          2.9167,
+          "open"
+         ],
+         [
+          3.0,
+          "half"
+         ],
+         [
+          3.0833,
+          "closed"
+         ],
+         [
+          3.1667,
+          "open"
+         ],
+         [
+          3.3333,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "08",
+        "char": "tourist",
+        "text": "出口在哪？",
+        "t": 28.574,
+        "audio": "audio/scripts/s3/08_tourist.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-daxuesheng",
+         "speed": 1.05,
+         "emotion": "neutral"
+        },
+        "dur": 1.4,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.3333,
+          "half"
+         ],
+         [
+          0.4167,
+          "open"
+         ],
+         [
+          0.6667,
+          "half"
+         ],
+         [
+          0.75,
+          "open"
+         ],
+         [
+          0.9167,
+          "half"
+         ],
+         [
+          1.0,
+          "closed"
+         ]
+        ]
+       },
+       {
+        "id": "09",
+        "char": "boss",
+        "text": "就是我的碗。",
+        "t": 30.324,
+        "audio": "audio/scripts/s3/09_boss.mp3",
+        "tts": {
+         "provider": "fal-ai/minimax/speech-2.8-hd",
+         "voice_id": "male-qn-badao",
+         "speed": 0.95,
+         "emotion": "happy"
+        },
+        "dur": 1.5673,
+        "cues": [
+         [
+          0.0,
+          "closed"
+         ],
+         [
+          0.4167,
+          "open"
+         ],
+         [
+          0.6667,
+          "half"
+         ],
+         [
+          0.75,
+          "open"
+         ],
+         [
+          0.9167,
+          "half"
+         ],
+         [
+          1.0,
+          "open"
+         ],
+         [
+          1.0833,
+          "half"
+         ],
+         [
+          1.1667,
+          "closed"
+         ]
+        ]
+       }
+      ],
+      "clips": [
+       {
+        "char": "ama",
+        "action": "work",
+        "t0": 0,
+        "t1": 2.9
+       },
+       {
+        "char": "boss",
+        "face": "smug",
+        "t0": 30.324,
+        "t1": 33.39
+       },
+       {
+        "char": "tourist",
+        "action": "walk",
+        "t0": 0.4,
+        "t1": 2.5,
+        "move": {
+         "from": [
+          -1000,
+          0
+         ]
+        }
+       },
+       {
+        "char": "tourist",
+        "action": "stop",
+        "t0": 2.5,
+        "t1": 2.75
+       },
+       {
+        "char": "stray",
+        "action": "walk",
+        "t0": 11.69,
+        "t1": 20.689999999999998,
+        "move": {
+         "from": [
+          -2520,
+          0
+         ],
+         "to": [
+          0,
+          0
+         ]
+        }
+       },
+       {
+        "char": "tourist",
+        "face": "shocked",
+        "t0": 6.65,
+        "t1": 9.32
+       },
+       {
+        "char": "boss",
+        "face": "demand",
+        "t0": 24.424,
+        "t1": 28.72
+       }
+      ],
+      "blinks": [
+       {
+        "char": "boss",
+        "t": 1.018,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 1.371,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 1.387,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 3.954,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 4.53,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 6.102,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 8.903,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 9.011,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 9.322,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 12.438,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 12.951,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 13.241,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 15.578,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 16.185,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 17.188,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 19.019,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 19.795,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 20.88,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 23.024,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 23.24,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 24.706,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 27.216,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 27.5,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 28.034,
+        "frames": 2
+       },
+       {
+        "char": "ama",
+        "t": 30.464,
+        "frames": 2
+       },
+       {
+        "char": "tourist",
+        "t": 30.668,
+        "frames": 2
+       },
+       {
+        "char": "boss",
+        "t": 32.051,
+        "frames": 2
+       }
+      ]
+     },
+     "defaults": {
+      "bg": "mine",
+      "weather": "night"
+     },
+     "desc": {
+      "zh": "換掉對白、時間軸和片長（也會帶入預設背景與天氣）",
+      "en": "Replaces dialogue, clips and length"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weather",
+   "name": {
+    "zh": "天氣與時段",
+    "en": "Weather & time"
+   },
+   "options": [
+    {
+     "id": "sunny",
+     "name": {
+      "zh": "☀ 晴天",
+      "en": "☀ Sunny"
+     },
+     "patch": {
+      "look": {
+       "preset": "sunny",
+       "golden_gain": [
+        1.06,
+        1.05,
+        1.02
+       ],
+       "dusk_gain": [
+        1.03,
+        1.02,
+        1.0
+       ],
+       "sun_rgb": [
+        255,
+        246,
+        215
+       ],
+       "dapple_amount": 0.55,
+       "lamp_min": 0,
+       "lamp_max": 0.03,
+       "lamp_rgb": [
+        255,
+        200,
+        140
+       ],
+       "saturation": 1.08,
+       "haze": 0,
+       "vignette": 0
+      },
+      "light": {
+       "rgb": [
+        255,
+        246,
+        232
+       ],
+       "amount": 0.12
+      },
+      "weather": {
+       "rain": 0
+      }
+     }
+    },
+    {
+     "id": "dusk",
+     "name": {
+      "zh": "🌇 傍晚",
+      "en": "🌇 Dusk"
+     },
+     "patch": {
+      "look": {
+       "preset": "dusk",
+       "golden_gain": [
+        1.05,
+        1.0,
+        0.92
+       ],
+       "dusk_gain": [
+        0.8,
+        0.82,
+        0.96
+       ],
+       "sun_rgb": [
+        255,
+        196,
+        130
+       ],
+       "dapple_amount": 0.42,
+       "lamp_min": 0.04,
+       "lamp_max": 0.26,
+       "lamp_rgb": [
+        255,
+        190,
+        120
+       ],
+       "saturation": 1,
+       "haze": 0,
+       "vignette": 0
+      },
+      "light": {
+       "rgb": [
+        255,
+        214,
+        178
+       ],
+       "amount": 0.3
+      },
+      "weather": {
+       "rain": 0
+      }
+     }
+    },
+    {
+     "id": "rainy",
+     "name": {
+      "zh": "🌧 雨天",
+      "en": "🌧 Rain"
+     },
+     "patch": {
+      "look": {
+       "preset": "rainy",
+       "golden_gain": [
+        0.8,
+        0.84,
+        0.92
+       ],
+       "dusk_gain": [
+        0.72,
+        0.76,
+        0.86
+       ],
+       "sun_rgb": [
+        220,
+        225,
+        235
+       ],
+       "dapple_amount": 0,
+       "lamp_min": 0.16,
+       "lamp_max": 0.26,
+       "lamp_rgb": [
+        255,
+        200,
+        140
+       ],
+       "saturation": 0.72,
+       "haze": 0.16,
+       "haze_rgb": [
+        165,
+        175,
+        190
+       ],
+       "vignette": 0.22
+      },
+      "light": {
+       "rgb": [
+        200,
+        212,
+        232
+       ],
+       "amount": 0.3
+      },
+      "weather": {
+       "rain": 0.65,
+       "rain_wind": 0.2,
+       "rain_speed": 1,
+       "splash": 0.6,
+       "rain_rgb": [
+        205,
+        215,
+        232
+       ],
+       "rain_db": -30
+      }
+     }
+    },
+    {
+     "id": "night",
+     "name": {
+      "zh": "🌙 晚上",
+      "en": "🌙 Night"
+     },
+     "patch": {
+      "look": {
+       "preset": "night",
+       "golden_gain": [
+        0.46,
+        0.5,
+        0.7
+       ],
+       "dusk_gain": [
+        0.42,
+        0.46,
+        0.66
+       ],
+       "sun_rgb": [
+        180,
+        190,
+        230
+       ],
+       "dapple_amount": 0,
+       "lamp_min": 0.5,
+       "lamp_max": 0.58,
+       "lamp_rgb": [
+        255,
+        185,
+        110
+       ],
+       "saturation": 0.88,
+       "haze": 0,
+       "vignette": 0.4
+      },
+      "light": {
+       "rgb": [
+        150,
+        165,
+        215
+       ],
+       "amount": 0.45
+      },
+      "weather": {
+       "rain": 0
+      }
+     }
+    },
+    {
+     "id": "rainy_night",
+     "name": {
+      "zh": "⛈ 雨夜",
+      "en": "⛈ Rainy night"
+     },
+     "patch": {
+      "look": {
+       "preset": "rainy_night",
+       "golden_gain": [
+        0.45,
+        0.5,
+        0.7
+       ],
+       "dusk_gain": [
+        0.4,
+        0.45,
+        0.66
+       ],
+       "sun_rgb": [
+        180,
+        190,
+        230
+       ],
+       "dapple_amount": 0,
+       "lamp_min": 0.55,
+       "lamp_max": 0.6,
+       "lamp_rgb": [
+        255,
+        185,
+        110
+       ],
+       "saturation": 0.8,
+       "haze": 0.1,
+       "haze_rgb": [
+        60,
+        70,
+        95
+       ],
+       "vignette": 0.4
+      },
+      "light": {
+       "rgb": [
+        150,
+        165,
+        215
+       ],
+       "amount": 0.45
+      },
+      "weather": {
+       "rain": 0.8,
+       "rain_wind": 0.25,
+       "rain_speed": 1,
+       "splash": 0.7,
+       "rain_rgb": [
+        150,
+        165,
+        200
+       ],
+       "rain_db": -28
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "bg",
+   "name": {
+    "zh": "場景",
+    "en": "Location"
+   },
+   "options": [
+    {
+     "id": "bridge",
+     "name": {
+      "zh": "猴硐貓橋",
+      "en": "Cat bridge"
+     },
+     "patch": {
+      "background": "assets/bg/bridge.png",
+      "look": {
+       "lamps": [
+        [
+         1520,
+         280,
+         160,
+         0.8
+        ],
+        [
+         1760,
+         280,
+         160,
+         0.8
+        ],
+        [
+         1560,
+         560,
+         420,
+         0.5
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "id": "bridge_night",
+     "name": {
+      "zh": "猴硐貓橋（夜）",
+      "en": "Cat bridge (night)"
+     },
+     "patch": {
+      "background": "assets/bg/bridge_night.png",
+      "look": {
+       "lamps": [
+        [
+         1570,
+         275,
+         170,
+         1.0
+        ],
+        [
+         1560,
+         560,
+         420,
+         0.6
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "id": "jiufen",
+     "name": {
+      "zh": "九份茶館老街",
+      "en": "Jiufen lantern lane"
+     },
+     "patch": {
+      "background": "assets/bg/jiufen.png",
+      "look": {
+       "lamps": [
+        [
+         368,
+         209,
+         150,
+         1.0
+        ],
+        [
+         598,
+         254,
+         150,
+         1.0
+        ],
+        [
+         905,
+         221,
+         150,
+         1.0
+        ],
+        [
+         1092,
+         183,
+         150,
+         1.0
+        ],
+        [
+         1560,
+         560,
+         420,
+         0.55
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "id": "mine",
+     "name": {
+      "zh": "礦坑舊鐵道",
+      "en": "Old mine railway"
+     },
+     "patch": {
+      "background": "assets/bg/mine.png",
+      "look": {
+       "lamps": [
+        [
+         1024,
+         248,
+         180,
+         1.0
+        ],
+        [
+         460,
+         470,
+         200,
+         0.5
+        ],
+        [
+         1560,
+         560,
+         420,
+         0.5
+        ]
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "boss",
+   "name": {
+    "zh": "礦長造型",
+    "en": "Chief's look"
+   },
+   "options": [
+    {
+     "id": "worker",
+     "name": {
+      "zh": "舊工作服（原版）",
+      "en": "Old work jacket"
+     },
+     "patch": {
+      "characters": {
+       "boss": {
+        "cels": {
+         "stand_closed": "assets/characters/boss/stand_closed.png",
+         "stand_half": "assets/characters/boss/stand_half.png",
+         "stand_open": "assets/characters/boss/stand_open.png",
+         "stand_blink": "assets/characters/boss/stand_blink.png",
+         "smug_closed": "assets/characters/boss/smug_closed.png",
+         "smug_open": "assets/characters/boss/smug_open.png",
+         "demand_closed": "assets/characters/boss/demand_closed.png",
+         "demand_half": "assets/characters/boss/demand_half.png",
+         "demand_open": "assets/characters/boss/demand_open.png"
+        }
+       }
+      }
+     }
+    },
+    {
+     "id": "raincoat",
+     "name": {
+      "zh": "黃雨衣",
+      "en": "Yellow raincoat"
+     },
+     "patch": {
+      "characters": {
+       "boss": {
+        "cels": {
+         "stand_closed": "assets/variants/boss_raincoat/stand_closed.png",
+         "stand_half": "assets/variants/boss_raincoat/stand_half.png",
+         "stand_open": "assets/variants/boss_raincoat/stand_open.png",
+         "stand_blink": "assets/variants/boss_raincoat/stand_blink.png",
+         "smug_closed": "assets/variants/boss_raincoat/smug_closed.png",
+         "smug_open": "assets/variants/boss_raincoat/smug_open.png",
+         "demand_closed": "assets/variants/boss_raincoat/demand_closed.png",
+         "demand_half": "assets/variants/boss_raincoat/demand_half.png",
+         "demand_open": "assets/variants/boss_raincoat/demand_open.png"
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "stray",
+   "name": {
+    "zh": "路過的貓",
+    "en": "Passing cat"
+   },
+   "options": [
+    {
+     "id": "tabby",
+     "name": {
+      "zh": "虎斑貓",
+      "en": "Tabby"
+     },
+     "patch": {
+      "characters": {
+       "stray": {
+        "name": "虎斑貓",
+        "cels": {
+         "walk_01": "assets/characters/stray/walk_01.png",
+         "walk_02": "assets/characters/stray/walk_02.png",
+         "walk_03": "assets/characters/stray/walk_03.png",
+         "walk_04": "assets/characters/stray/walk_04.png"
+        }
+       }
+      }
+     }
+    },
+    {
+     "id": "tuxedo",
+     "name": {
+      "zh": "賓士貓",
+      "en": "Tuxedo cat"
+     },
+     "patch": {
+      "characters": {
+       "stray": {
+        "name": "賓士貓",
+        "cels": {
+         "walk_01": "assets/variants/stray_tuxedo/walk_01.png",
+         "walk_02": "assets/variants/stray_tuxedo/walk_02.png",
+         "walk_03": "assets/variants/stray_tuxedo/walk_03.png",
+         "walk_04": "assets/variants/stray_tuxedo/walk_04.png"
+        }
+       }
+      }
+     }
+    },
+    {
+     "id": "black",
+     "name": {
+      "zh": "黑貓",
+      "en": "Black cat"
+     },
+     "patch": {
+      "characters": {
+       "stray": {
+        "name": "黑貓",
+        "cels": {
+         "walk_01": "assets/variants/stray_black/walk_01.png",
+         "walk_02": "assets/variants/stray_black/walk_02.png",
+         "walk_03": "assets/variants/stray_black/walk_03.png",
+         "walk_04": "assets/variants/stray_black/walk_04.png"
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
