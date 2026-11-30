@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>罐罐通行稅・互動版｜猴硐貓村</title>
+<meta name="description" content="猴硐貓村的選擇分歧小遊戲：要不要給花花礦長罐罐？六個結局等你收集。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐱</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <div id="stage">
+    <canvas id="cv" width="1920" height="1080" aria-label="遊戲畫面"></canvas>
+
+    <div id="hud" hidden>
+      <button id="btn-auto" class="chip" aria-pressed="false" title="自動播放">⏩ 自動</button>
+      <button id="btn-mute" class="chip" aria-pressed="false" title="聲音開關">🔊</button>
+      <button id="btn-home" class="chip" title="回標題">🏠</button>
+    </div>
+
+    <section id="title" class="layer">
+      <div class="card title-card">
+        <p class="kicker">猴硐貓村</p>
+        <h1>罐罐通行稅<span>互動版</span></h1>
+        <p class="lead">花花礦長擋在貓橋上收稅。<br>你的選擇，決定小佑的下場。</p>
+        <button id="btn-start" class="btn primary">開始遊戲</button>
+        <button id="btn-gallery" class="btn">結局收集 <b id="count">0/6</b></button>
+        <p class="hint">點畫面或按空白鍵看下一句・建議開聲音</p>
+      </div>
+    </section>
+
+    <section id="choices" class="layer" hidden>
+      <div class="choice-box">
+        <p id="prompt"></p>
+        <div id="choice-list"></div>
+      </div>
+    </section>
+
+    <section id="ending" class="layer" hidden>
+      <div class="card end-card">
+        <p class="kicker" id="end-kind"></p>
+        <div class="end-icon" id="end-icon"></div>
+        <h2 id="end-title"></h2>
+        <p id="end-text"></p>
+        <p class="hint" id="end-count"></p>
+        <div class="row">
+          <button id="btn-retry" class="btn primary">回到上一個選擇</button>
+          <button id="btn-again" class="btn">從頭再玩</button>
+          <button id="btn-gallery2" class="btn">結局收集</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="layer" hidden>
+      <div class="card gallery-card">
+        <h2>結局收集 <b id="count2"></b></h2>
+        <ol id="gallery-list"></ol>
+        <div class="row">
+          <button id="btn-back" class="btn primary">返回</button>
+          <button id="btn-reset" class="btn small">清除紀錄</button>
+        </div>
+      </div>
+    </section>
+
+    <div id="dialog" hidden>
+      <p id="speaker"></p>
+      <p id="line"></p>
+      <span id="more" aria-hidden="true">▼</span>
+    </div>
+  </div>
+  <p id="loading">載入中…</p>
+</main>
+<audio id="voice" preload="auto"></audio>
+<script src="game.js"></script>
+</body>
+</html>
